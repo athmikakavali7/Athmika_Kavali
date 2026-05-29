@@ -1,6 +1,6 @@
 # Data Engineering Portfolio
 
-Software Engineer at Capgemini (Cisco) with experience in software development, data processing, and automation. Building expertise in Data Engineering through hands-on projects focused on ETL pipelines, distributed processing, cloud platforms, and analytics.
+Software Engineer at Capgemini supporting Cisco systems, with experience in software development, data processing, automation, and ETL workflows. Hands-on experience building data pipelines and data processing solutions using Python, PySpark, SQL, and AWS.
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
