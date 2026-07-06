@@ -34,54 +34,7 @@ Software Engineer at Capgemini supporting Cisco systems, with experience in soft
 https://github.com/athmikakavali7/incremental-transaction-batch-pipeline
 
 ------------------------------------------------------------------------------------------------------------------------------------------
-
-### AWS Data Lake Pipeline
-*In Progress*
-
-Planned features:
-- Data ingestion from multiple sources
-- AWS-based storage architecture
-- Automated transformation workflows
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-### Airflow ETL Orchestration
-*In Progress*
-
-Planned features:
-- DAG orchestration
-- Pipeline monitoring
-- Automated scheduling
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-### Spark Data Quality Framework
-*In Progress*
-
-Planned features:
-- Data quality rules
-- Validation framework
-- Error reporting
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-### Data Warehouse Analytics
-*In Progress*
-
-Planned features:
-- Star schema design
-- Fact and dimension modeling
-- Analytical SQL workloads
-
-------------------------------------------------------------------------------------------------------------------------------------------
-
-## Current Focus
-
-- Data Engineering
-- Distributed Data Processing
-- ETL Architecture
-- Data Warehousing
-- Cloud Data Platforms
+Retail-Data-platform:
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
